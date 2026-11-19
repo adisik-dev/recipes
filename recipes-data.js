@@ -114,5 +114,11 @@ const RECIPES = [
     url: "recipes/crispy-potatoes-airfryer.html",
     tags: ["תוספות", "איירפרייר", "צמחוני"],
     time: "45 דקות"
+  },
+  {
+    title: "שווארמה א לה עדי",
+    url: "recipes/shawarma-a-la-adi.html",
+    tags: ["מנות עיקריות", "עוף", "איירפרייר"],
+    time: "30 דקות"
   }
 ];
