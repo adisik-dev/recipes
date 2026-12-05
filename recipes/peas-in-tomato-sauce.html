@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>אפונה עדינה ברוטב עגבניות | המתכונים שלי</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.json">
+  <meta name="theme-color" content="#3f5d4a" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161512" media="(prefers-color-scheme: dark)">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1><a href="../index.html"><img src="../icon-192.png" alt=""> המתכונים שלי</a></h1>
+  </header>
+  <main>
+    <a class="back-link" href="../index.html">&rarr; כל המתכונים</a>
+    <h1 dir="auto">אפונה עדינה ברוטב עגבניות</h1>
+    <div class="recipe-meta" dir="auto">
+      <span>⏱ כ-30 דקות</span>
+      <span>🍽 4 מנות</span>
+      <div class="recipe-tags" dir="auto">
+        <span class="recipe-tag" data-tag="תוספות">תוספות</span>
+        <span class="recipe-tag" data-tag="צמחוני">צמחוני</span>
+      </div>
+    </div>
+
+    <h2>מצרכים</h2>
+    <ul class="ingredients" dir="auto">
+      <li>600 גרם אפונה עדינה קפואה (אפשר ישר מהמקפיא, בלי הפשרה)</li>
+      <li>בצל בינוני, קצוץ</li>
+      <li>2 שיני שום כתושות</li>
+      <li>2 כפות שמן זית</li>
+      <li>2 כפות רסק עגבניות</li>
+      <li>3/4 כוס מים חמים (1/2 כוס אם שוטפים את האפונה לפני)</li>
+      <li>3/4 כפית מלח</li>
+      <li>1/4 כפית פלפל שחור</li>
+      <li>1/2 כפית סוכר</li>
+      <li>1 כפית מיץ לימון</li>
+      <li>2 כפות פטרוזיליה או שמיר קצוץ</li>
+    </ul>
+
+    <h2>הוראות הכנה</h2>
+    <ol class="steps" dir="auto">
+      <li>מטגנים את הבצל בשמן זית כ-5 דקות על אש בינונית, עד שהוא שקוף.</li>
+      <li>מוסיפים את השום לדקה, ואז את הרסק לעוד דקה-שתיים.</li>
+      <li>יוצקים את המים ומתבלים במלח, פלפל וסוכר. מערבבים עד שהרוטב אחיד.</li>
+      <li>מוסיפים את האפונה, מביאים לרתיחה, מנמיכים את האש, מכסים ומבשלים כ-15 דקות. אם הסיר מתייבש, מוסיפים כמה כפות מים חמים.</li>
+      <li>מכבים את האש, מוסיפים לימון ועשבי תיבול ומתקנים תיבול.</li>
+    </ol>
+
+    <h2>הערות</h2>
+    <ul dir="auto">
+      <li>אפונה טרייה צריכה 20-25 דקות בישול.</li>
+      <li>לרוטב סמיך יותר, מבשלים בלי מכסה בדקות האחרונות.</li>
+      <li>אפשר להוסיף גזר בקוביות קטנות עם הבצל.</li>
+      <li>טעים עם אורז או כתוספת לביצה או טופו.</li>
+      <li>הזמן הכולל משוער — לא צוין במקור.</li>
+    </ul>
+  </main>
+
+  <script src="../tag-colors.js"></script>
+  <script>
+    document.querySelectorAll(".recipe-tag").forEach(el => {
+      el.classList.add(tagColorClass(el.dataset.tag));
+    });
+  </script>
+</body>
+</html>

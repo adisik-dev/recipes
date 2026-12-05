@@ -120,5 +120,11 @@ const RECIPES = [
     url: "recipes/shawarma-a-la-adi.html",
     tags: ["מנות עיקריות", "עוף", "איירפרייר"],
     time: "30 דקות"
+  },
+  {
+    title: "אפונה עדינה ברוטב עגבניות",
+    url: "recipes/peas-in-tomato-sauce.html",
+    tags: ["תוספות", "צמחוני"],
+    time: "30 דקות"
   }
 ];
