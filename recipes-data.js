@@ -126,5 +126,11 @@ const RECIPES = [
     url: "recipes/peas-in-tomato-sauce.html",
     tags: ["תוספות", "צמחוני"],
     time: "30 דקות"
+  },
+  {
+    title: "שוקיים ואורז בסמטי אדום בשקית צלייה",
+    url: "recipes/chicken-drumsticks-red-basmati-roasting-bag.html",
+    tags: ["מנות עיקריות", "עוף", "שקית צלייה"],
+    time: "כשעה ורבע בתנור"
   }
 ];
