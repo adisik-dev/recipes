@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>עוף ברביקיו היקורי במחבת | המתכונים שלי</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.json">
+  <meta name="theme-color" content="#3f5d4a" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161512" media="(prefers-color-scheme: dark)">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1><a href="../index.html"><img src="../icon-192.png" alt=""> המתכונים שלי</a></h1>
+  </header>
+  <main>
+    <a class="back-link" href="../index.html">&rarr; כל המתכונים</a>
+    <h1 dir="auto">עוף ברביקיו היקורי במחבת</h1>
+    <div class="recipe-meta" dir="auto">
+      <span>⏱ כ-20 דקות</span>
+      <span>🍽 כ-4 מנות (משוער)</span>
+      <div class="recipe-tags" dir="auto">
+        <span class="recipe-tag" data-tag="מנות עיקריות">מנות עיקריות</span>
+        <span class="recipe-tag" data-tag="עוף">עוף</span>
+      </div>
+    </div>
+
+    <p dir="auto">קל להכנה, במחבת רחבה, עם רוטב ברביקיו היקורי מוכן מבקבוק.</p>
+
+    <h2>מצרכים</h2>
+    <ul class="ingredients" dir="auto">
+      <li>1 ק"ג פרגיות בלי עור, חתוכות לקוביות (כ-2.5 ס"מ)</li>
+      <li>2 כפות שמן</li>
+      <li>מלח ופלפל שחור</li>
+      <li>כ-1 כוס רוטב ברביקיו היקורי</li>
+      <li>אופציונלי: 2-3 שיני שום כתושות, כף דבש או סילאן, פפריקה מעושנת</li>
+    </ul>
+
+    <h2>הוראות הכנה</h2>
+    <ol class="steps" dir="auto">
+      <li>מייבשים את הקוביות בנייר מטבח ומתבלים במלח ופלפל.</li>
+      <li>מחממים שמן במחבת רחבה וחמה.</li>
+      <li>צורבים בשני סבבים, בשכבה אחת: 3-4 דקות בצד אחד בלי להזיז, ואז 2-3 דקות בצד השני. מוציאים לצלחת.</li>
+      <li>מנמיכים את האש. אם משתמשים בשום, מטגנים אותו 20 שניות.</li>
+      <li>מוסיפים את הרוטב (ודבש, אם רוצים) וממתינים עד שהוא מבעבע.</li>
+      <li>מחזירים את העוף למחבת עם הנוזלים שבצלחת.</li>
+      <li>מערבבים 4-5 דקות, עד שהרוטב סמיך ומצפה כל קובייה.</li>
+      <li>בודקים קובייה גדולה: הפנים צריך להיות עסיסי, בלי ורוד.</li>
+    </ol>
+
+    <h2>טיפים</h2>
+    <ul dir="auto">
+      <li>מוסיפים רוטב רק אחרי הצריבה, כי הסוכר שבו נשרף מהר.</li>
+      <li>אם הרוטב סמיך מדי, מוסיפים כף מים.</li>
+      <li>מגישים עם תפוחי אדמה, אורז, תירס או סלט כרוב.</li>
+    </ul>
+
+    <h2>אחסון</h2>
+    <ul dir="auto">
+      <li>בקופסה סגורה במקרר, עד 3 ימים.</li>
+    </ul>
+  </main>
+
+  <script src="../tag-colors.js"></script>
+  <script>
+    document.querySelectorAll(".recipe-tag").forEach(el => {
+      el.classList.add(tagColorClass(el.dataset.tag));
+    });
+  </script>
+</body>
+</html>

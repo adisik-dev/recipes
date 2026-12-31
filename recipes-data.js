@@ -132,5 +132,11 @@ const RECIPES = [
     url: "recipes/chicken-drumsticks-red-basmati-roasting-bag.html",
     tags: ["מנות עיקריות", "עוף", "שקית צלייה"],
     time: "כשעה ורבע בתנור"
+  },
+  {
+    title: "עוף ברביקיו היקורי במחבת",
+    url: "recipes/hickory-bbq-chicken-skillet.html",
+    tags: ["מנות עיקריות", "עוף"],
+    time: "20 דקות"
   }
 ];
